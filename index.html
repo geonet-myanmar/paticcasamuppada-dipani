@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="mul">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ปรมัตถโชติกะ · Paramatthajotikā · ပရမတ္ထဇောတိကာ — ปฏิจจสมุปปาททีปนี และปัจจัย ๒๔</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&family=Noto+Serif+Thai:wght@400;600;700&family=Noto+Serif+Myanmar:wght@400;600;700&family=Cinzel:wght@600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #C4A962;
+            --burgundy: #5C1F1F;
+            --cream: #F5EFE0;
+            --brown: #3E2723;
+            --orange: #D4722B;
+            --light-gold: #E8D5B7;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Sarabun', 'Noto Serif Thai', serif;
+            line-height: 1.8;
+            color: var(--brown);
+            background: linear-gradient(135deg, var(--cream) 0%, #FFF9F0 50%, var(--light-gold) 100%);
+            min-height: 100vh;
+        }
+        .border-top, .border-bottom {
+            position: fixed;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(90deg, var(--gold) 0%, var(--orange) 25%, var(--burgundy) 50%, var(--orange) 75%, var(--gold) 100%);
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(196, 169, 98, 0.3);
+        }
+        .border-top { top: 0; }
+        .border-bottom { bottom: 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 60px 30px 40px; }
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, rgba(196, 169, 98, 0.15) 0%, rgba(212, 114, 43, 0.1) 100%);
+            border-radius: 20px;
+            border: 2px solid var(--gold);
+            box-shadow: 0 8px 32px rgba(92, 31, 31, 0.15);
+        }
+        .title-thai {
+            font-family: 'Noto Serif Thai', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--burgundy);
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(196, 169, 98, 0.3);
+        }
+        .title-pali {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            font-style: italic;
+            color: var(--orange);
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+        .author {
+            font-size: 1.1rem;
+            color: #5D4E37;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid var(--gold);
+        }
+        .section {
+            background: white;
+            padding: 40px;
+            margin-bottom: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(62, 39, 35, 0.1);
+            border-left: 6px solid var(--gold);
+        }
+        .section-title {
+            font-family: 'Noto Serif Thai', serif;
+            font-size: 2rem;
+            color: var(--burgundy);
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid var(--gold);
+        }
+        .section-title::before {
+            content: '◆';
+            color: var(--orange);
+            margin-right: 15px;
+        }
+        .subsection-title {
+            font-family: 'Noto Serif Thai', serif;
+            font-size: 1.5rem;
+            color: var(--orange);
+            margin: 30px 0 15px;
+            font-weight: 600;
+        }
+        .pali {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            color: var(--orange);
+            font-weight: 600;
+        }
+        .highlight {
+            background: linear-gradient(135deg, rgba(196, 169, 98, 0.1) 0%, rgba(212, 114, 43, 0.05) 100%);
+            padding: 25px;
+            margin: 20px 0;
+            border-left: 5px solid var(--orange);
+            border-radius: 8px;
+        }
+        .note {
+            background: rgba(212, 114, 43, 0.08);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border: 1px solid var(--orange);
+        }
+        .note::before { content: '📿 '; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            box-shadow: 0 4px 16px rgba(62, 39, 35, 0.1);
+        }
+        thead {
+            background: linear-gradient(135deg, var(--burgundy) 0%, var(--orange) 100%);
+            color: white;
+        }
+        th, td { padding: 15px; border-bottom: 1px solid rgba(196, 169, 98, 0.2); }
+        th { font-weight: 700; }
+        .lang-selector {
+            position: fixed;
+            top: 80px;
+            right: 20px;
+            z-index: 999;
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            max-width: 220px;
+            justify-content: flex-end;
+        }
+        .lang-btn {
+            background: white;
+            padding: 8px 14px;
+            border-radius: 20px;
+            box-shadow: 0 4px 16px rgba(62, 39, 35, 0.2);
+            border: 2px solid var(--gold);
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--burgundy);
+            font-size: 0.85rem;
+            transition: background 0.2s, color 0.2s;
+        }
+        .lang-btn:hover, .lang-btn.active { background: var(--gold); color: white; }
+        .title-myanmar {
+            font-family: 'Noto Serif Myanmar', serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--burgundy);
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(196, 169, 98, 0.3);
+        }
+        .lang-section { display: none; }
+        .lang-section.active { display: block; }
+        ul { list-style: none; padding-left: 0; }
+        ul li { padding: 8px 0 8px 30px; position: relative; }
+        ul li::before {
+            content: '◇';
+            position: absolute;
+            left: 8px;
+            color: var(--gold);
+        }
+        @media (max-width: 768px) {
+            .title-thai { font-size: 2rem; }
+            .title-myanmar { font-size: 2rem; }
+            .section { padding: 25px; }
+            .lang-selector { top: 60px; right: 10px; gap: 4px; }
+            .lang-btn { padding: 6px 10px; font-size: 0.78rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="border-top"></div>
+    <div class="border-bottom"></div>
+    
+    <div class="lang-selector">
+        <button class="lang-btn active" onclick="switchLang('thai', this)">ไทย</button>
+        <button class="lang-btn" onclick="switchLang('english', this)">English</button>
+        <button class="lang-btn" onclick="switchLang('myanmar', this)">မြန်မာ</button>
+    </div>
+
+    <div class="container">
+        <!-- THAI VERSION -->
+        <div id="thai" class="lang-section active">
+            <header>
+                <h1 class="title-thai">ปรมัตถโชติกะ</h1>
+                <h2 class="title-pali">Paṭiccasamuppāda-dīpanī</h2>
+                <p class="title-thai" style="font-size: 1.8rem; margin-top: 20px;">
+                    ปฏิจจสมุปปาททีปนี และปัจจัย ๒๔ โดยย่อ
+                </p>
+                <p style="font-size: 1.2rem; margin-top: 15px;">หลักสูตรมัชฌิมอาภิธรรมิกะโท</p>
+                <div class="author">
+                    รจนาโดย<br>
+                    <strong>พระสัทธัมมโชติกะ ธัมมาจริยะ</strong><br>
+                    พระบูรพาจารย์แห่งอภิธรรมโชติกะวิทยาลัย<br>
+                    มหาวิทยาลัยมหาจุฬาลงกรณราชวิทยาลัย
+                </div>
+            </header>
+
+            <section class="section">
+                <h2 class="section-title">คำนำ</h2>
+                <p class="pali" style="text-align: center; margin-bottom: 20px;">
+                    Vattuṁkāmo ahaṁ ajja paṭipadaṁ nādhigacchāmi<br>
+                    Sāsanaṁ panidhaṁ nānā pubbācāriyamaggo<br>
+                    yasmiṁ tasmiṁ tadubhayaṁ ārabhissāmi<br>
+                    etassa paccayākārapaṇṇannaṁ<br>
+                    ajjanogāho'va sāgaro desanānayaṁ anudiṭṭhaṁ<br>
+                    abuddhinno pavattati sannissāyatthavaṇṇanaṁ<br>
+                    Suṇātha samāhitā
+                </p>
+
+                <div class="highlight">
+                    <p>บัดนี้ อาตมาภาพมีความประสงค์จะกล่าวพรรณนาปฏิจจสมุปบาทธรรม โดยพิสดาร แต่ลำพังปัญญาของอาตมาภาพเองนั้น คาดว่าจะกระทำไปไม่รอด เหมือนหนึ่งบุรุษที่ตกอยู่ในมหาสมุทร หาที่ยึดเกาะไม่ได้ฉันนั้น</p>
+                    <p style="margin-top: 15px;">แต่อย่างไรก็ดี พระบาลีที่พุทธองค์ได้ทรงเทศนาไว้อย่างวิจิตรพิสดารโดยนัยต่างๆ มีปฏิจจสมุปบาทวิภังค์ นิทานวัคคสังยุต เป็นต้น และอรรถกถา มีสัมโมหวิโนทนีอรรถกถา วิสุทธิมรรคอรรถกถา เป็นต้น และฎีกามีวิภาวินีฎีกา ปรมัตถทีปนีฎีกา ภาษาฎีกา เป็นต้น ที่การกล่าวพรรณนาเนื้อความของบูรพาจารย์ทั้งหลายก็ยังเป็นไปอยู่มิได้ขาดสาย</p>
+                </div>
+
+                <p class="pali" style="text-align: center; margin: 30px 0; color: var(--orange);">
+                    Icchitaṁ patthitaṁ tesaṁ khippameva samijjhatu<br>
+                    Sabbe pūrentu saṅkappā cando paṇṇaraso yathā
+                </p>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">ปฏิจจสมุปบาท ๑๒ องค์</h2>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ลำดับ</th>
+                            <th>ชื่อภาษาไทย</th>
+                            <th>ชื่อภาษาบาลี</th>
+                            <th>ความหมาย</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>๑</td>
+                            <td><strong>อวิชชา</strong></td>
+                            <td><span class="pali">Avijjā</span></td>
+                            <td>ความไม่รู้ ความมืดบอด ความหลงงมงาย</td>
+                        </tr>
+                        <tr>
+                            <td>๒</td>
+                            <td><strong>สังขาร</strong></td>
+                            <td><span class="pali">Saṅkhārā</span></td>
+                            <td>การปรุงแต่ง เจตนาที่ก่อให้เกิดกรรม</td>
+                        </tr>
+                        <tr>
+                            <td>๓</td>
+                            <td><strong>วิญญาณ</strong></td>
+                            <td><span class="pali">Viññāṇa</span></td>
+                            <td>ความรู้ การรับรู้อารมณ์</td>
+                        </tr>
+                        <tr>
+                            <td>๔</td>
+                            <td><strong>นามรูป</strong></td>
+                            <td><span class="pali">Nāmarūpa</span></td>
+                            <td>นามและรูป จิตใจและร่างกาย</td>
+                        </tr>
+                        <tr>
+                            <td>๕</td>
+                            <td><strong>สฬายตนะ</strong></td>
+                            <td><span class="pali">Saḷāyatana</span></td>
+                            <td>อายตนะ ๖ ทวารที่รับรู้อารมณ์</td>
+                        </tr>
+                        <tr>
+                            <td>๖</td>
+                            <td><strong>ผัสสะ</strong></td>
+                            <td><span class="pali">Phassa</span></td>
+                            <td>การกระทบ การสัมผัส</td>
+                        </tr>
+                        <tr>
+                            <td>๗</td>
+                            <td><strong>เวทนา</strong></td>
+                            <td><span class="pali">Vedanā</span></td>
+                            <td>ความรู้สึก การเสวยอารมณ์</td>
+                        </tr>
+                        <tr>
+                            <td>๘</td>
+                            <td><strong>ตัณหา</strong></td>
+                            <td><span class="pali">Taṇhā</span></td>
+                            <td>ความทะยานอยาก ความใคร่</td>
+                        </tr>
+                        <tr>
+                            <td>๙</td>
+                            <td><strong>อุปาทาน</strong></td>
+                            <td><span class="pali">Upādāna</span></td>
+                            <td>ความยึดมั่น ความถือมั่น</td>
+                        </tr>
+                        <tr>
+                            <td>๑๐</td>
+                            <td><strong>ภพ</strong></td>
+                            <td><span class="pali">Bhava</span></td>
+                            <td>ความมี กรรมและผล</td>
+                        </tr>
+                        <tr>
+                            <td>๑๑</td>
+                            <td><strong>ชาติ</strong></td>
+                            <td><span class="pali">Jāti</span></td>
+                            <td>ความเกิด การบังเกิดขึ้น</td>
+                        </tr>
+                        <tr>
+                            <td>๑๒</td>
+                            <td><strong>ชรามรณะ</strong></td>
+                            <td><span class="pali">Jarāmaraṇa</span></td>
+                            <td>ความแก่และความตาย</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note">
+                    ปฏิจจสมุปบาท ๑๒ องค์นี้ แสดงให้เห็นถึงวงจรแห่งการเวียนว่ายตายเกิดในสังสารวัฏฏ์ องค์แต่ละองค์เป็นปัจจัยให้องค์ถัดไปเกิดขึ้น ก่อให้เกิดความทุกข์อย่างไม่รู้จบสิ้น จนกว่าจะตัดด้วยปัญญา
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">อัทธา ๓ - การจำแนกตามกาล</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>กาล</th>
+                            <th>เหตุ (เหตุธรรม)</th>
+                            <th>ผล (ผลธรรม)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>อดีต</strong></td>
+                            <td>
+                                ๑. อวิชชา<br>
+                                ๒. สังขาร
+                            </td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ปัจจุบัน</strong></td>
+                            <td>
+                                ๘. ตัณหา<br>
+                                ๙. อุปาทาน<br>
+                                ๑๐. ภพ
+                            </td>
+                            <td>
+                                ๓. วิญญาณ<br>
+                                ๔. นามรูป<br>
+                                ๕. สฬายตนะ<br>
+                                ๖. ผัสสะ<br>
+                                ๗. เวทนา
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>อนาคต</strong></td>
+                            <td>—</td>
+                            <td>
+                                ๑๑. ชาติ<br>
+                                ๑๒. ชรามรณะ
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="highlight">
+                    <h3 class="subsection-title">คำอธิบาย</h3>
+                    <p>การเวียนว่ายตายเกิดในสังสารวัฏฏ์ไม่ได้เกิดขึ้นเฉพาะในชาตินี้ชาติเดียว แต่เป็นกระบวนการที่ต่อเนื่องมาจากอดีต ผ่านปัจจุบัน และจะดำเนินต่อไปในอนาคต</p>
+                    <ul style="margin-top: 15px;">
+                        <li><strong>อดีต:</strong> อวิชชาและสังขารในอดีตชาติ เป็นเหตุให้เกิดชาตินี้</li>
+                        <li><strong>ปัจจุบัน:</strong> มีทั้งผล (วิญญาณ-เวทนา) จากอดีต และเหตุ (ตัณหา-ภพ) ที่จะนำไปสู่อนาคต</li>
+                        <li><strong>อนาคต:</strong> ชาติและชรามรณะ เป็นผลของกรรมที่ทำในปัจจุบัน</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">สันธิ ๓ - เงื่อนที่เชื่อมต่อ</h2>
+
+                <div class="highlight">
+                    <h3 class="subsection-title">๑. อดีตปัจจุบันสันธิ</h3>
+                    <p><span class="pali">Saṅkhārapaccayā viññāṇaṁ</span></p>
+                    <p style="margin-top: 10px;">สังขาร (การปรุงแต่ง) ในอดีตชาติ เป็นปัจจัยให้วิญญาณ (ความรู้) ในปัจจุบันชาติเกิดขึ้น นั่นคือ กรรมที่กระทำในอดีตเป็นเหตุให้เกิดการปฏิสนธิในชาตินี้</p>
+                </div>
+
+                <div class="highlight">
+                    <h3 class="subsection-title">๒. ปัจจุบันปัจจุบันสันธิ</h3>
+                    <p><span class="pali">Vedanāpaccayā taṇhā</span></p>
+                    <p style="margin-top: 10px;">เวทนา (ความรู้สึก) เป็นปัจจัยให้ตัณหา (ความทะยานอยาก) เกิดขึ้น นี่คือ<strong>จุดสำคัญที่สุด</strong> เพราะเป็นจุดที่เราสามารถตัดวงจรแห่งทุกข์ได้ ด้วยการไม่ให้ตัณหาเกิดตามเวทนา</p>
+                </div>
+
+                <div class="highlight">
+                    <h3 class="subsection-title">๓. ปัจจุบันอนาคตสันธิ</h3>
+                    <p><span class="pali">Bhavapaccayā jāti</span></p>
+                    <p style="margin-top: 10px;">ภพ (ความมี/กรรม) ในปัจจุบัน เป็นปัจจัยให้ชาติ (ความเกิด) ในอนาคตเกิดขึ้น นั่นคือ กรรมที่กระทำในชาตินี้จะเป็นเหตุให้เกิดในชาติหน้า</p>
+                </div>
+
+                <div class="note" style="margin-top: 30px; background: linear-gradient(135deg, rgba(212, 114, 43, 0.15) 0%, rgba(196, 169, 98, 0.1) 100%);">
+                    <strong>⚠️ ข้อสำคัญ:</strong> เงื่อนที่ ๒ (ปัจจุบันปัจจุบันสันธิ) เป็นจุดที่สำคัญที่สุดในการปฏิบัติธรรม เพราะเป็นจุดที่เราสามารถใช้สติสัมปชัญญะเข้าไปตัดวงจรแห่งทุกข์ได้ โดยการไม่ให้ตัณหาเกิดตามเวทนา ถ้าตัดได้ที่จุดนี้ ก็จะไม่มีการสะสมกรรมใหม่ (ภพ) และจะไม่มีการเกิดในอนาคต (ชาติ) อีกต่อไป
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">วัฏฏะ ๓ และมูล ๒</h2>
+
+                <h3 class="subsection-title">วัฏฏะ ๓ (วัฏ ๓)</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>วัฏ</th>
+                            <th>ความหมาย</th>
+                            <th>องค์ประกอบ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>กิเลสวัฏ</strong></td>
+                            <td>วัฏแห่งกิเลส</td>
+                            <td>อวิชชา, ตัณหา, อุปาทาน</td>
+                        </tr>
+                        <tr>
+                            <td><strong>กัมมวัฏ</strong></td>
+                            <td>วัฏแห่งกรรม</td>
+                            <td>สังขาร, ภพ</td>
+                        </tr>
+                        <tr>
+                            <td><strong>วิปากวัฏ</strong></td>
+                            <td>วัฏแห่งวิบาก (ผล)</td>
+                            <td>วิญญาณ, นามรูป, สฬายตนะ, ผัสสะ, เวทนา, ชาติ, ชรามรณะ</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title" style="margin-top: 40px;">มูล ๒ (ราก ๒)</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>มูล</th>
+                            <th>ความหมาย</th>
+                            <th>องค์ประกอบ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>กิเลสมูล</strong></td>
+                            <td>รากฐานแห่งกิเลส<br>เป็นต้นเหตุแห่งความทุกข์</td>
+                            <td>อวิชชา, ตัณหา</td>
+                        </tr>
+                        <tr>
+                            <td><strong>กัมมมูล</strong></td>
+                            <td>รากฐานแห่งกรรม<br>เป็นกรรมที่ก่อให้เกิดชาติใหม่</td>
+                            <td>สังขาร, ภพ</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note" style="margin-top: 25px;">
+                    <strong>ความสัมพันธ์:</strong> กิเลสมูล → กัมมมูล → วิบาก (ผล) → กิเลสมูล (วนกลับมาใหม่)<br>
+                    วงจรแห่งความทุกข์ที่หมุนเวียนไม่รู้จบ จนกว่าจะตัดด้วยปัญญา
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">ปัจจัย ๒๔ (Paccaya 24)</h2>
+
+                <p>ปัจจัย ๒๔ คือ เหตุปัจจัย ๒๔ ประการ ที่แสดงถึงความสัมพันธ์ระหว่างธรรมต่างๆ อย่างละเอียด ดังที่ปรากฏในคัมภีร์อภิธรรม ปริจเฉทที่ ๘ ปัจจยสังคหะ</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ลำดับ</th>
+                            <th>ภาษาไทย</th>
+                            <th>ภาษาบาลี</th>
+                            <th>ความหมายโดยสังเขป</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>๑</td>
+                            <td>เหตุปัจจัย</td>
+                            <td><span class="pali">Hetupaccaya</span></td>
+                            <td>เป็นเหตุ มีโลภะ โทสะ โมหะ อโลภะ อโทสะ อโมหะ</td>
+                        </tr>
+                        <tr>
+                            <td>๒</td>
+                            <td>อารัมมณปัจจัย</td>
+                            <td><span class="pali">Ārammaṇapaccaya</span></td>
+                            <td>เป็นอารมณ์</td>
+                        </tr>
+                        <tr>
+                            <td>๓</td>
+                            <td>อธิปติปัจจัย</td>
+                            <td><span class="pali">Adhipatipaccaya</span></td>
+                            <td>เป็นใหญ่ มีฉันทะ วิริยะ จิต วิมังสา</td>
+                        </tr>
+                        <tr>
+                            <td>๔</td>
+                            <td>อนันตรปัจจัย</td>
+                            <td><span class="pali">Anantarapaccaya</span></td>
+                            <td>เป็นไปติดกัน</td>
+                        </tr>
+                        <tr>
+                            <td>๕</td>
+                            <td>สมนันตรปัจจัย</td>
+                            <td><span class="pali">Samanantarapaccaya</span></td>
+                            <td>เป็นไปเสมอติดกัน</td>
+                        </tr>
+                        <tr>
+                            <td>๖</td>
+                            <td>สหชาตปัจจัย</td>
+                            <td><span class="pali">Sahajātapaccaya</span></td>
+                            <td>เกิดพร้อมกัน</td>
+                        </tr>
+                        <tr>
+                            <td>๗</td>
+                            <td>อัญญมัญญปัจจัย</td>
+                            <td><span class="pali">Aññamaññapaccaya</span></td>
+                            <td>เป็นปัจจัยซึ่งกันและกัน</td>
+                        </tr>
+                        <tr>
+                            <td>๘</td>
+                            <td>นิสสยปัจจัย</td>
+                            <td><span class="pali">Nissayapaccaya</span></td>
+                            <td>เป็นที่อาศัย</td>
+                        </tr>
+                        <tr>
+                            <td>๙</td>
+                            <td>อุปนิสสยปัจจัย</td>
+                            <td><span class="pali">Upanissayapaccaya</span></td>
+                            <td>เป็นเหตุใกล้</td>
+                        </tr>
+                        <tr>
+                            <td>๑๐</td>
+                            <td>ปุเรชาตปัจจัย</td>
+                            <td><span class="pali">Purejātapaccaya</span></td>
+                            <td>เกิดก่อน</td>
+                        </tr>
+                        <tr>
+                            <td>๑๑</td>
+                            <td>ปัจฉาชาตปัจจัย</td>
+                            <td><span class="pali">Pacchājātapaccaya</span></td>
+                            <td>เกิดหลัง</td>
+                        </tr>
+                        <tr>
+                            <td>๑๒</td>
+                            <td>อาเสวนปัจจัย</td>
+                            <td><span class="pali">Āsevanapaccaya</span></td>
+                            <td>เป็นไปเนื่องๆ</td>
+                        </tr>
+                        <tr>
+                            <td>๑๓</td>
+                            <td>กัมมปัจจัย</td>
+                            <td><span class="pali">Kammapaccaya</span></td>
+                            <td>เป็นกรรม</td>
+                        </tr>
+                        <tr>
+                            <td>๑๔</td>
+                            <td>วิปากปัจจัย</td>
+                            <td><span class="pali">Vipākapaccaya</span></td>
+                            <td>เป็นวิบาก (ผล)</td>
+                        </tr>
+                        <tr>
+                            <td>๑๕</td>
+                            <td>อาหารปัจจัย</td>
+                            <td><span class="pali">Āhārapaccaya</span></td>
+                            <td>เป็นอาหาร</td>
+                        </tr>
+                        <tr>
+                            <td>๑๖</td>
+                            <td>อินทริยปัจจัย</td>
+                            <td><span class="pali">Indriyapaccaya</span></td>
+                            <td>เป็นอินทรีย์</td>
+                        </tr>
+                        <tr>
+                            <td>๑๗</td>
+                            <td>ฌานปัจจัย</td>
+                            <td><span class="pali">Jhānapaccaya</span></td>
+                            <td>เป็นฌาน</td>
+                        </tr>
+                        <tr>
+                            <td>๑๘</td>
+                            <td>มัคคปัจจัย</td>
+                            <td><span class="pali">Maggapaccaya</span></td>
+                            <td>เป็นมรรค</td>
+                        </tr>
+                        <tr>
+                            <td>๑๙</td>
+                            <td>สัมปยุตตปัจจัย</td>
+                            <td><span class="pali">Sampayuttapaccaya</span></td>
+                            <td>เป็นไปประกอบกัน</td>
+                        </tr>
+                        <tr>
+                            <td>๒๐</td>
+                            <td>วิปปยุตตปัจจัย</td>
+                            <td><span class="pali">Vippayuttapaccaya</span></td>
+                            <td>เป็นไปไม่ประกอบกัน</td>
+                        </tr>
+                        <tr>
+                            <td>๒๑</td>
+                            <td>อัตถิปัจจัย</td>
+                            <td><span class="pali">Atthipaccaya</span></td>
+                            <td>มีอยู่</td>
+                        </tr>
+                        <tr>
+                            <td>๒๒</td>
+                            <td>นัตถิปัจจัย</td>
+                            <td><span class="pali">Natthipaccaya</span></td>
+                            <td>ไม่มี</td>
+                        </tr>
+                        <tr>
+                            <td>๒๓</td>
+                            <td>วิคตปัจจัย</td>
+                            <td><span class="pali">Vigatapaccaya</span></td>
+                            <td>ล่วงไป</td>
+                        </tr>
+                        <tr>
+                            <td>๒๔</td>
+                            <td>อวิคตปัจจัย</td>
+                            <td><span class="pali">Avigatapaccaya</span></td>
+                            <td>ไม่ล่วงไป</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note">
+                    ปัจจัย ๒๔ นี้ แสดงถึงความสัมพันธ์ระหว่างธรรมทั้งหลายอย่างละเอียดลึกซึ้ง เป็นหัวใจสำคัญของพระอภิธรรม ช่วยให้เข้าใจธรรมชาติของสรรพสิ่งตามความเป็นจริง
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">วิธีการตัดวงจรปฏิจจสมุปบาท</h2>
+
+                <div class="highlight">
+                    <p class="pali" style="text-align: center; margin-bottom: 20px;">
+                        Tassāyeva taṇhāya asesavirāganirodhā upādānanirodho<br>
+                        Upādānanirodhā bhavanirodho<br>
+                        Bhavanirodhā jātinirodho<br>
+                        Jātinirodhā jarāmaraṇaṁ sokaparidevadukkhadomanassupāyāsā nirujjhanti<br>
+                        Evametassa kevalassa dukkhakkhandhassa nirodho hoti
+                    </p>
+
+                    <p>เพราะการดับสูญสิ้นแห่งตัณหาโดยไม่มีเหลือนี้แหละ อุปาทานจึงดับลง<br>
+                    เพราะการดับสูญสิ้นแห่งอุปาทาน ภวะจึงดับลง<br>
+                    เพราะการดับสูญสิ้นแห่งภวะ ชาติจึงดับลง<br>
+                    เพราะการดับสูญสิ้นแห่งชาติ ชรามรณะ โสกะ ปริเทวะ ทุกขะ โทมนัสสะ อุปายาสะ จึงดับลง<br>
+                    ความสูญสิ้นแห่งกองทุกข์ทั้งปวง ย่อมเป็นไปดังนี้</p>
+                </div>
+
+                <div class="note" style="margin-top: 30px; background: linear-gradient(135deg, rgba(212, 114, 43, 0.15) 0%, rgba(196, 169, 98, 0.1) 100%);">
+                    <h3 class="subsection-title">หลักปฏิบัติสำคัญ</h3>
+                    <ul>
+                        <li><strong>กำหนดเวทนา:</strong> เมื่อเกิดเวทนาสุข ทุกข์ หรือเฉยๆ ให้กำหนดรู้ว่า "เวทนา"</li>
+                        <li><strong>ไม่ปล่อยให้ตัณหาเกิด:</strong> ใช้สติสัมปชัญญะกำหนดเวทนา ไม่ให้เกิดความชอบหรือไม่ชอบตาม</li>
+                        <li><strong>เห็นความไม่เที่ยง:</strong> มองเห็นว่าเวทนาทุกอย่างเกิดขึ้น ตั้งอยู่ และดับไป</li>
+                        <li><strong>วางใจเป็นกลาง:</strong> ไม่ยินดียินร้ายกับเวทนาที่เกิดขึ้น</li>
+                    </ul>
+
+                    <p style="margin-top: 20px; font-weight: 600; color: var(--burgundy);">
+                        ถ้าทำได้เช่นนี้ ตัณหาก็จะไม่เกิด เมื่อตัณหาไม่เกิด อุปาทานก็ไม่เกิด เมื่ออุปาทานไม่เกิด ภพก็ไม่เกิด เมื่อภพไม่เกิด ชาติในภพใหม่ก็ไม่เกิด เมื่อชาติไม่เกิด ชรา มรณะ และทุกข์ทั้งปวงก็ไม่เกิด นี่คือการตัดวงจรปฏิจจสมุปบาทได้สำเร็จ
+                    </p>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">สรุป</h2>
+
+                <div class="highlight">
+                    <p><strong>ปฏิจจสมุปบาท</strong> คือ หลักธรรมที่แสดงถึงกฎแห่งเหตุปัจจัยที่เป็นสากล แสดงให้เห็นว่าสิ่งทั้งปวงในโลกนี้เกิดขึ้นเพราะอาศัยเหตุปัจจัย ไม่มีสิ่งใดเกิดขึ้นโดยปราศจากเหตุปัจจัย</p>
+
+                    <p style="margin-top: 15px;"><strong>การศึกษาปฏิจจสมุปบาท</strong> ช่วยให้เรา:</p>
+                    <ul style="margin-top: 10px;">
+                        <li>เข้าใจที่มาที่ไปของความทุกข์</li>
+                        <li>เห็นวิธีการดับทุกข์ที่ถูกต้อง</li>
+                        <li>ปฏิบัติธรรมได้อย่างมีประสิทธิภาพ</li>
+                        <li>ตัดวงจรแห่งการเวียนว่ายตายเกิด</li>
+                        <li>บรรลุถึงพระนิพพาน</li>
+                    </ul>
+
+                    <p style="margin-top: 20px; font-style: italic; color: var(--burgundy);">
+                        "ผู้ใดเห็นปฏิจจสมุปบาท ผู้นั้นเห็นธรรม<br>
+                        ผู้ใดเห็นธรรม ผู้นั้นเห็นพระพุทธเจ้า"
+                    </p>
+                </div>
+
+                <p class="pali" style="text-align: center; margin-top: 40px; font-size: 1.2rem; color: var(--orange);">
+                    Sabbadānaṁ dhammadānaṁ jināti<br>
+                    การให้ธรรมะ ย่อมชนะการให้ทั้งปวง
+                </p>
+            </section>
+        </div>
+
+        <!-- ENGLISH VERSION -->
+        <div id="english" class="lang-section">
+            <header>
+                <h1 class="title-thai">Paramatthajotikā</h1>
+                <h2 class="title-pali">Paṭiccasamuppāda-dīpanī</h2>
+                <p class="title-thai" style="font-size: 1.8rem; margin-top: 20px;">
+                    An Exposition of Dependent Origination<br>and the 24 Conditions in Brief
+                </p>
+                <p style="font-size: 1.2rem; margin-top: 15px;">Curriculum for Intermediate Abhidhamma Studies</p>
+                <div class="author">
+                    Composed by<br>
+                    <strong>Phra Saddhammajoṭika Dhammācariya</strong><br>
+                    Former Instructor at Abhidhammajoṭika College<br>
+                    Mahachulalongkornrajavidyalaya University<br>
+                    Founder of Saddhammajoṭika Foundation
+                </div>
+            </header>
+
+            <section class="section">
+                <h2 class="section-title">Introduction</h2>
+                <p class="pali" style="text-align: center; margin-bottom: 20px;">
+                    Vattuṁkāmo ahaṁ ajja paṭipadaṁ nādhigacchāmi<br>
+                    Sāsanaṁ panidhaṁ nānā pubbācāriyamaggo<br>
+                    yasmiṁ tasmiṁ tadubhayaṁ ārabhissāmi<br>
+                    etassa paccayākārapaṇṇannaṁ<br>
+                    ajjanogāho'va sāgaro desanānayaṁ anudiṭṭhaṁ<br>
+                    abuddhinno pavattati sannissāyatthavaṇṇanaṁ<br>
+                    Suṇātha samāhitā
+                </p>
+
+                <div class="highlight">
+                    <p>Today, I wish to expound upon the Dependent Origination (Paṭiccasamuppāda) in detail. However, relying solely on my own wisdom would be insufficient, like a person drowning in the great ocean with nothing to hold onto.</p>
+                    <p style="margin-top: 15px;">Nevertheless, the Buddha's teachings on this matter are wonderfully detailed in various texts such as the Paṭiccasamuppāda Vibhaṅga, Nidānavagga Saṁyutta, and commentaries including Sammohavinodanī, Visuddhimagga-aṭṭhakathā, and sub-commentaries like Vibhāvinī-ṭīkā, Paramattha-dīpanī-ṭīkā, and Bhāsā-ṭīkā. The expositions of our ancient teachers continue unbroken.</p>
+                    <p style="margin-top: 15px;">Therefore, I shall expound upon Dependent Origination (including the 24 Conditions and Concepts) by relying on these Pāli texts and commentaries. May all virtuous practitioners listen attentively and study this treatise.</p>
+                </div>
+
+                <p class="pali" style="text-align: center; margin: 30px 0; color: var(--orange);">
+                    Icchitaṁ patthitaṁ tesaṁ khippameva samijjhatu<br>
+                    Sabbe pūrentu saṅkappā cando paṇṇaraso yathā<br>
+                    <span style="font-size: 0.9rem; font-style: normal; display: block; margin-top: 10px;">
+                    May all their wishes and aspirations be quickly fulfilled,<br>
+                    May all intentions be completed, like the full moon on the fifteenth day
+                    </span>
+                </p>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">The 12 Links of Dependent Origination</h2>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>English Name</th>
+                            <th>Pāli Term</th>
+                            <th>Meaning</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><strong>Ignorance</strong></td>
+                            <td><span class="pali">Avijjā</span></td>
+                            <td>Lack of knowledge, spiritual blindness, delusion</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><strong>Formations</strong></td>
+                            <td><span class="pali">Saṅkhārā</span></td>
+                            <td>Volitional formations, mental constructions that create karma</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><strong>Consciousness</strong></td>
+                            <td><span class="pali">Viññāṇa</span></td>
+                            <td>Awareness, cognition of objects</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><strong>Name-and-Form</strong></td>
+                            <td><span class="pali">Nāmarūpa</span></td>
+                            <td>Mind and body, mentality and materiality</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td><strong>Six Sense Bases</strong></td>
+                            <td><span class="pali">Saḷāyatana</span></td>
+                            <td>The six internal sense bases (eye, ear, nose, tongue, body, mind)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td><strong>Contact</strong></td>
+                            <td><span class="pali">Phassa</span></td>
+                            <td>Sense-impression, contact between sense base, object, and consciousness</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td><strong>Feeling</strong></td>
+                            <td><span class="pali">Vedanā</span></td>
+                            <td>Sensation, affective tone (pleasant, unpleasant, or neutral)</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td><strong>Craving</strong></td>
+                            <td><span class="pali">Taṇhā</span></td>
+                            <td>Thirst, desire, attachment</td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td><strong>Clinging</strong></td>
+                            <td><span class="pali">Upādāna</span></td>
+                            <td>Grasping, attachment, holding on</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td><strong>Becoming</strong></td>
+                            <td><span class="pali">Bhava</span></td>
+                            <td>Existence, the process of becoming, karma and rebirth</td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td><strong>Birth</strong></td>
+                            <td><span class="pali">Jāti</span></td>
+                            <td>Birth, arising, coming into existence</td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td><strong>Aging-and-Death</strong></td>
+                            <td><span class="pali">Jarāmaraṇa</span></td>
+                            <td>Old age and death, decay and dissolution</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note">
+                    These 12 links show the cycle of rebirth in saṁsāra. Each link conditions the arising of the next, creating suffering without end until wisdom cuts through the chain.
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">The Three Periods (Tayo Addhā)</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Time Period</th>
+                            <th>Causes (Hetu)</th>
+                            <th>Effects (Phala)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Past</strong></td>
+                            <td>
+                                1. Ignorance (Avijjā)<br>
+                                2. Formations (Saṅkhārā)
+                            </td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Present</strong></td>
+                            <td>
+                                8. Craving (Taṇhā)<br>
+                                9. Clinging (Upādāna)<br>
+                                10. Becoming (Bhava)
+                            </td>
+                            <td>
+                                3. Consciousness (Viññāṇa)<br>
+                                4. Name-and-Form (Nāmarūpa)<br>
+                                5. Six Sense Bases (Saḷāyatana)<br>
+                                6. Contact (Phassa)<br>
+                                7. Feeling (Vedanā)
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Future</strong></td>
+                            <td>—</td>
+                            <td>
+                                11. Birth (Jāti)<br>
+                                12. Aging-and-Death (Jarāmaraṇa)
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="highlight">
+                    <h3 class="subsection-title">Explanation</h3>
+                    <p>The cycle of rebirth in saṁsāra does not occur in just this one lifetime, but is a continuous process spanning from the past, through the present, and continuing into the future.</p>
+                    <ul style="margin-top: 15px;">
+                        <li><strong>Past:</strong> Ignorance and formations in past lives caused this present birth</li>
+                        <li><strong>Present:</strong> Contains both effects (consciousness-feeling) from the past and causes (craving-becoming) that will lead to the future</li>
+                        <li><strong>Future:</strong> Birth and aging-death are the results of karma created in the present</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">The Three Connections (Tisandhi)</h2>
+
+                <div class="highlight">
+                    <h3 class="subsection-title">1. Past-Present Connection</h3>
+                    <p><span class="pali">Saṅkhārapaccayā viññāṇaṁ</span></p>
+                    <p style="margin-top: 10px;">Formations (saṅkhārā) in past lives condition consciousness (viññāṇa) in the present life. That is, karma performed in the past causes conception in this life.</p>
+                </div>
+
+                <div class="highlight">
+                    <h3 class="subsection-title">2. Present-Present Connection</h3>
+                    <p><span class="pali">Vedanāpaccayā taṇhā</span></p>
+                    <p style="margin-top: 10px;">Feeling (vedanā) conditions craving (taṇhā). This is the <strong>most critical point</strong> because it is where we can break the cycle of suffering by preventing craving from arising in response to feeling.</p>
+                </div>
+
+                <div class="highlight">
+                    <h3 class="subsection-title">3. Present-Future Connection</h3>
+                    <p><span class="pali">Bhavapaccayā jāti</span></p>
+                    <p style="margin-top: 10px;">Becoming (bhava/karma) in the present conditions birth (jāti) in the future. That is, karma performed in this life will cause rebirth in a future life.</p>
+                </div>
+
+                <div class="note" style="margin-top: 30px; background: linear-gradient(135deg, rgba(212, 114, 43, 0.15) 0%, rgba(196, 169, 98, 0.1) 100%);">
+                    <strong>⚠️ Critical Point:</strong> The second connection (present-present) is the most important for practice. It is where we can use mindfulness and clear comprehension to cut the cycle of suffering by preventing craving from arising in response to feeling. If we can cut at this point, there will be no accumulation of new karma (bhava), and no future rebirth (jāti).
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">The Three Rounds and Two Roots</h2>
+
+                <h3 class="subsection-title">Three Rounds (Tīṇi Vaṭṭāni)</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Round</th>
+                            <th>Meaning</th>
+                            <th>Components</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Kilesa-vaṭṭa</strong></td>
+                            <td>Round of Defilements</td>
+                            <td>Ignorance, Craving, Clinging</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Kamma-vaṭṭa</strong></td>
+                            <td>Round of Action/Karma</td>
+                            <td>Formations, Becoming</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Vipāka-vaṭṭa</strong></td>
+                            <td>Round of Result</td>
+                            <td>Consciousness, Name-and-Form, Six Sense Bases, Contact, Feeling, Birth, Aging-and-Death</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title" style="margin-top: 40px;">Two Roots (Dve Mūlāni)</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Root</th>
+                            <th>Meaning</th>
+                            <th>Components</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Kilesa-mūla</strong></td>
+                            <td>Root of Defilements<br>The fundamental cause of suffering</td>
+                            <td>Ignorance (Avijjā), Craving (Taṇhā)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Kamma-mūla</strong></td>
+                            <td>Root of Action<br>The karma that creates new existence</td>
+                            <td>Formations (Saṅkhārā), Becoming (Bhava)</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note" style="margin-top: 25px;">
+                    <strong>The Relationship:</strong> Defilement-root → Action-root → Results → Defilement-root (cycling back)<br>
+                    This is the endless cycle of suffering until it is cut through with wisdom.
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">The 24 Conditions (Catuv īsati Paccayā)</h2>
+
+                <p>The 24 Conditions are causal relationships that show how phenomena are interconnected in detail, as found in Abhidhamma, Chapter 8: Paccayasaṅgaha (Compendium of Relations).</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>English</th>
+                            <th>Pāli</th>
+                            <th>Brief Meaning</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Root Condition</td><td><span class="pali">Hetupaccaya</span></td><td>Being a root cause (greed, hatred, delusion, or their opposites)</td></tr>
+                        <tr><td>2</td><td>Object Condition</td><td><span class="pali">Ārammaṇapaccaya</span></td><td>Being an object of cognition</td></tr>
+                        <tr><td>3</td><td>Predominance Condition</td><td><span class="pali">Adhipatipaccaya</span></td><td>Being dominant (desire, effort, mind, investigation)</td></tr>
+                        <tr><td>4</td><td>Contiguity Condition</td><td><span class="pali">Anantarapaccaya</span></td><td>Arising immediately before</td></tr>
+                        <tr><td>5</td><td>Immediacy Condition</td><td><span class="pali">Samanantarapaccaya</span></td><td>Arising immediately and continuously before</td></tr>
+                        <tr><td>6</td><td>Conascence Condition</td><td><span class="pali">Sahajātapaccaya</span></td><td>Arising together</td></tr>
+                        <tr><td>7</td><td>Mutuality Condition</td><td><span class="pali">Aññamaññapaccaya</span></td><td>Being mutually conditioning</td></tr>
+                        <tr><td>8</td><td>Dependence Condition</td><td><span class="pali">Nissayapaccaya</span></td><td>Being a support/foundation</td></tr>
+                        <tr><td>9</td><td>Strong Dependence</td><td><span class="pali">Upanissayapaccaya</span></td><td>Being a decisive support</td></tr>
+                        <tr><td>10</td><td>Pre-nascence Condition</td><td><span class="pali">Purejātapaccaya</span></td><td>Arising before</td></tr>
+                        <tr><td>11</td><td>Post-nascence Condition</td><td><span class="pali">Pacchājātapaccaya</span></td><td>Arising after</td></tr>
+                        <tr><td>12</td><td>Repetition Condition</td><td><span class="pali">Āsevanapaccaya</span></td><td>Arising repeatedly</td></tr>
+                        <tr><td>13</td><td>Kamma Condition</td><td><span class="pali">Kammapaccaya</span></td><td>Being volitional action</td></tr>
+                        <tr><td>14</td><td>Result Condition</td><td><span class="pali">Vipākapaccaya</span></td><td>Being a karmic result</td></tr>
+                        <tr><td>15</td><td>Nutriment Condition</td><td><span class="pali">Āhārapaccaya</span></td><td>Being nutriment/sustenance</td></tr>
+                        <tr><td>16</td><td>Faculty Condition</td><td><span class="pali">Indriyapaccaya</span></td><td>Being a controlling faculty</td></tr>
+                        <tr><td>17</td><td>Jhāna Condition</td><td><span class="pali">Jhānapaccaya</span></td><td>Being absorption/close application</td></tr>
+                        <tr><td>18</td><td>Path Condition</td><td><span class="pali">Maggapaccaya</span></td><td>Being a path factor</td></tr>
+                        <tr><td>19</td><td>Association Condition</td><td><span class="pali">Sampayuttapaccaya</span></td><td>Being associated</td></tr>
+                        <tr><td>20</td><td>Dissociation Condition</td><td><span class="pali">Vippayuttapaccaya</span></td><td>Being dissociated</td></tr>
+                        <tr><td>21</td><td>Presence Condition</td><td><span class="pali">Atthipaccaya</span></td><td>Being present</td></tr>
+                        <tr><td>22</td><td>Absence Condition</td><td><span class="pali">Natthipaccaya</span></td><td>Being absent</td></tr>
+                        <tr><td>23</td><td>Abeyance Condition</td><td><span class="pali">Vigatapaccaya</span></td><td>Having passed away</td></tr>
+                        <tr><td>24</td><td>Non-abeyance Condition</td><td><span class="pali">Avigatapaccaya</span></td><td>Not having passed away</td></tr>
+                    </tbody>
+                </table>
+
+                <div class="note">
+                    These 24 Conditions demonstrate the intricate relationships between all phenomena in precise detail. They form the heart of Abhidhamma philosophy and help us understand the true nature of reality.
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">Breaking the Cycle of Dependent Origination</h2>
+
+                <div class="highlight">
+                    <p class="pali" style="text-align: center; margin-bottom: 20px;">
+                        Tassāyeva taṇhāya asesavirāganirodhā upādānanirodho<br>
+                        Upādānanirodhā bhavanirodho<br>
+                        Bhavanirodhā jātinirodho<br>
+                        Jātinirodhā jarāmaraṇaṁ sokaparidevadukkhadomanassupāyāsā nirujjhanti<br>
+                        Evametassa kevalassa dukkhakkhandhassa nirodho hoti
+                    </p>
+
+                    <p>Through the complete fading away and cessation of craving, clinging ceases.<br>
+                    Through the cessation of clinging, becoming ceases.<br>
+                    Through the cessation of becoming, birth ceases.<br>
+                    Through the cessation of birth, aging-and-death, sorrow, lamentation, pain, grief, and despair cease.<br>
+                    Thus is the cessation of this entire mass of suffering.
+                    </p>
+                </div>
+
+                <div class="note" style="margin-top: 30px; background: linear-gradient(135deg, rgba(212, 114, 43, 0.15) 0%, rgba(196, 169, 98, 0.1) 100%);">
+                    <h3 class="subsection-title">Essential Practice Points</h3>
+                    <ul>
+                        <li><strong>Observe Feeling:</strong> When pleasant, unpleasant, or neutral feelings arise, note them as "feeling"</li>
+                        <li><strong>Prevent Craving:</strong> Use mindfulness and clear comprehension to observe feelings without liking or disliking</li>
+                        <li><strong>See Impermanence:</strong> Recognize that all feelings arise, persist, and pass away</li>
+                        <li><strong>Maintain Equanimity:</strong> Do not rejoice or despair with arising feelings</li>
+                    </ul>
+
+                    <p style="margin-top: 20px; font-weight: 600; color: var(--burgundy);">
+                        If you can do this, craving will not arise. When craving does not arise, clinging does not arise. When clinging does not arise, becoming does not arise. When becoming does not arise, birth in a new existence does not arise. When birth does not arise, aging, death, and all suffering do not arise. This is the successful cutting of the cycle of Dependent Origination.
+                    </p>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">Conclusion</h2>
+
+                <div class="highlight">
+                    <p><strong>Paṭiccasamuppāda (Dependent Origination)</strong> is a universal law showing conditionality. It demonstrates that all phenomena in this world arise dependent on causes and conditions. Nothing arises without causes and conditions.</p>
+
+                    <p style="margin-top: 15px;"><strong>Studying Dependent Origination</strong> helps us:</p>
+                    <ul style="margin-top: 10px;">
+                        <li>Understand the origin of suffering</li>
+                        <li>See the correct way to end suffering</li>
+                        <li>Practice Dhamma effectively</li>
+                        <li>Break the cycle of rebirth</li>
+                        <li>Attain Nibbāna</li>
+                    </ul>
+
+                    <p style="margin-top: 20px; font-style: italic; color: var(--burgundy);">
+                        "Whoever sees Dependent Origination sees the Dhamma.<br>
+                        Whoever sees the Dhamma sees the Buddha."
+                    </p>
+                </div>
+
+                <p class="pali" style="text-align: center; margin-top: 40px; font-size: 1.2rem; color: var(--orange);">
+                    Sabbadānaṁ dhammadānaṁ jināti<br>
+                    <span style="font-size: 0.9rem; font-style: normal; display: block; margin-top: 10px;">
+                    The gift of Dhamma excels all gifts
+                    </span>
+                </p>
+            </section>
+        </div>
+
+        <!-- MYANMAR VERSION -->
+        <div id="myanmar" class="lang-section">
+            <header>
+                <h1 class="title-myanmar">ပရမတ္ထဇောတိကာ</h1>
+                <h2 class="title-pali">Paṭiccasamuppāda-dīpanī</h2>
+                <p class="title-myanmar" style="font-size: 1.6rem; margin-top: 20px;">
+                    ပဋိစ္စသမုပ္ပာဒ်နှင့် ပစ္စည်း ၂၄ ပါး အကျဉ်းချုပ်
+                </p>
+                <p style="font-size: 1.2rem; margin-top: 15px;">အဘိဓမ္မာ အလတ်တန်း သင်ရိုး</p>
+                <div class="author">
+                    ရေးသားသူ<br>
+                    <strong>ဆရာတော် သဒ္ဓမ္မဇောတိကဓမ္မာစရိယ</strong><br>
+                    အဘိဓမ္မာဇောတိကဗဟိုကောလိပ် ဆရာတော်ဟောင်း<br>
+                    မဟာချုဠာလောင်ကောင်ရာဇဝိဒျာလယ်တက္ကသိုလ်
+                </div>
+            </header>
+
+            <section class="section">
+                <h2 class="section-title">နိဒါန်း</h2>
+                <p class="pali" style="text-align: center; margin-bottom: 20px;">
+                    Vattuṁkāmo ahaṁ ajja paṭipadaṁ nādhigacchāmi<br>
+                    Sāsanaṁ panidhaṁ nānā pubbācāriyamaggo<br>
+                    yasmiṁ tasmiṁ tadubhayaṁ ārabhissāmi<br>
+                    etassa paccayākārapaṇṇannaṁ<br>
+                    ajjanogāho'va sāgaro desanānayaṁ anudiṭṭhaṁ<br>
+                    abuddhinno pavattati sannissāyatthavaṇṇanaṁ<br>
+                    Suṇātha samāhitā
+                </p>
+
+                <div class="highlight">
+                    <p>ဤနေ့ ပဋိစ္စသမုပ္ပာဒ်တရားကို ပြည့်ပြည့်စုံစုံ ဖော်ပြလိုသော်လည်း ကိုယ်ပိုင်ပညာဥာဏ်ဖြင့်သာ မဖြေရှင်းနိုင်ဟု သိမြင်ရ၏ — ပင်လယ်ကြီးထဲ ကျသွားသောသူ မှီငြမ်းစရာမရှိဘဲ ကြမ်းနှောင်းနေသကဲ့သို့ ဖြစ်သည်။</p>
+                    <p style="margin-top: 15px;">သို့သော် ဘုရားသာသနာ၌ ဘုရားရှင် မိန့်တော်မူသော ပဋိစ္စသမုပ္ပာဒ်ဝိဘင်္ဂ၊ နိဒါနဝဂ်သံယုတ် ဟူသောပါဠိတော်များ၊ ဆမ္မောဟဝိနောဒနီ-အနုဋီကာ၊ ဝိသုဒ္ဓိမဂ္ဂ-အနုဋီကာ ဟူသောအနုဋီကာများ၊ ဝိဘာဝနီ-ဋီကာ၊ ပရမတ္ထဒီပနီ-ဋီကာ၊ ဘာသာဋီကာ ဟူသောဋီကာများ — ဆရာကြီးများ ရေးသားဖော်ပြခဲ့သော ရှင်းလင်းချက်များ မပြတ်ရပ်တည်နေဆဲ ဖြစ်သည်။</p>
+                </div>
+
+                <p class="pali" style="text-align: center; margin: 30px 0; color: var(--orange);">
+                    Icchitaṁ patthitaṁ tesaṁ khippameva samijjhatu<br>
+                    Sabbe pūrentu saṅkappā cando paṇṇaraso yathā
+                </p>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">ပဋိစ္စသမုပ္ပာဒ် ၁၂ ချက်</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>အမှတ်</th>
+                            <th>မြန်မာ</th>
+                            <th>ပါဠိ</th>
+                            <th>အဓိပ္ပာယ်</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>၁</td>
+                            <td><strong>အဝိဇ္ဇာ</strong></td>
+                            <td><span class="pali">Avijjā</span></td>
+                            <td>မသိမမြင်ခြင်း၊ တိမ်မိုက်မဲမောမှုန်ခြင်း</td>
+                        </tr>
+                        <tr>
+                            <td>၂</td>
+                            <td><strong>သင်ခါရ</strong></td>
+                            <td><span class="pali">Saṅkhārā</span></td>
+                            <td>ပြုပြင်ဖန်တီးမှု၊ ကံကိုဖြစ်ပေါ်စေသောစေတနာ</td>
+                        </tr>
+                        <tr>
+                            <td>၃</td>
+                            <td><strong>ဝိညာဉ်</strong></td>
+                            <td><span class="pali">Viññāṇa</span></td>
+                            <td>သိမြင်ခြင်း၊ အာရုံကို ရိပ်မိ ဖမ်းယူမှု</td>
+                        </tr>
+                        <tr>
+                            <td>၄</td>
+                            <td><strong>နာမ်ရုပ်</strong></td>
+                            <td><span class="pali">Nāmarūpa</span></td>
+                            <td>နာမ်နှင့်ရုပ်၊ စိတ်နှင့်ခန္ဓာကိုယ်</td>
+                        </tr>
+                        <tr>
+                            <td>၅</td>
+                            <td><strong>သဠာယတန</strong></td>
+                            <td><span class="pali">Saḷāyatana</span></td>
+                            <td>အာယတန ၆ ပါး၊ အာရုံခံ ဆက်ဆံသောတံခါး</td>
+                        </tr>
+                        <tr>
+                            <td>၆</td>
+                            <td><strong>ဖဿ</strong></td>
+                            <td><span class="pali">Phassa</span></td>
+                            <td>ထိတွေ့မှု၊ အာရုံ-အာယတန-ဝိညာဉ် ဆုံဆည်းမှု</td>
+                        </tr>
+                        <tr>
+                            <td>၇</td>
+                            <td><strong>ဝေဒနာ</strong></td>
+                            <td><span class="pali">Vedanā</span></td>
+                            <td>ခံစားမှု (သုခ၊ ဒုက္ခ၊ ဥပေကျ)</td>
+                        </tr>
+                        <tr>
+                            <td>၈</td>
+                            <td><strong>တဏှာ</strong></td>
+                            <td><span class="pali">Taṇhā</span></td>
+                            <td>တပ်မက်မှု၊ ဆာလောင်မွတ်သိပ်ခြင်း</td>
+                        </tr>
+                        <tr>
+                            <td>၉</td>
+                            <td><strong>ဥပါဒါန်</strong></td>
+                            <td><span class="pali">Upādāna</span></td>
+                            <td>ကပ်ငြိမြဲ ကိုင်ရြိမ်ခြင်း</td>
+                        </tr>
+                        <tr>
+                            <td>၁၀</td>
+                            <td><strong>ဘဝ</strong></td>
+                            <td><span class="pali">Bhava</span></td>
+                            <td>ဖြစ်တည်မှု၊ ကံနှင့်ကံ၏အကျိုး</td>
+                        </tr>
+                        <tr>
+                            <td>၁၁</td>
+                            <td><strong>ဇာတိ</strong></td>
+                            <td><span class="pali">Jāti</span></td>
+                            <td>မွေးဖွားပေါ်ပေါက်ခြင်း</td>
+                        </tr>
+                        <tr>
+                            <td>၁၂</td>
+                            <td><strong>ဇရာမရဏ</strong></td>
+                            <td><span class="pali">Jarāmaraṇa</span></td>
+                            <td>အိုနာသေဆုံးမှု</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note">
+                    ဤပဋိစ္စသမုပ္ပာဒ် ၁၂ ချက်သည် သံသရာ၌ ဝိုင်းပတ်ဆက်နွယ်မှုကို ဖော်ပြ၏။ တစ်ချက်စီသည် နောက်ချက်ကို ဖြစ်ပေါ်စေသောပစ္စည်းဖြစ်ကာ ပညာဥာဏ်ဖြင့် ဖြတ်တောက်မချင်း ဒုက္ခသည် မဆုံးနိုင်ဘဲ ဖြစ်ပေါ်နေမည်ဖြစ်သည်။
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">ကာလ ၃ ပါး — အချိန်အလိုက် ခွဲခြားပြခြင်း</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ကာလ</th>
+                            <th>အကြောင်း (ဟေတုဓမ္မ)</th>
+                            <th>အကျိုး (ဖလဓမ္မ)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>အတိတ်</strong></td>
+                            <td>
+                                ၁. အဝိဇ္ဇာ<br>
+                                ၂. သင်ခါရ
+                            </td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ပစ္စုပ္ပန်</strong></td>
+                            <td>
+                                ၈. တဏှာ<br>
+                                ၉. ဥပါဒါန်<br>
+                                ၁၀. ဘဝ
+                            </td>
+                            <td>
+                                ၃. ဝိညာဉ်<br>
+                                ၄. နာမ်ရုပ်<br>
+                                ၅. သဠာယတန<br>
+                                ၆. ဖဿ<br>
+                                ၇. ဝေဒနာ
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>အနာဂတ်</strong></td>
+                            <td>—</td>
+                            <td>
+                                ၁၁. ဇာတိ<br>
+                                ၁၂. ဇရာမရဏ
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="highlight">
+                    <h3 class="subsection-title">ရှင်းလင်းချက်</h3>
+                    <p>သံသရာ၌ ဝိုင်းပတ်ကျင်လည်မှုသည် ဤဘဝတစ်ဘဝ၌သာ ဖြစ်ပျက်သည်မဟုတ် — အတိတ်မှ ဆင်းသက်လာ၍ ပစ္စုပ္ပန်ကိုဖြတ်ကာ အနာဂတ်သို့ ဆက်ဝင်သွားသော ဆက်လက်ဖြစ်ပျက်မှုဖြစ်သည်။</p>
+                    <ul style="margin-top: 15px;">
+                        <li><strong>အတိတ်:</strong> အတိတ်ဘဝ၌ရှိသော အဝိဇ္ဇာနှင့် သင်ခါရသည် ဤဘဝ ဖြစ်ပေါ်ရခြင်းကို ဖြစ်ပေါ်စေ၏</li>
+                        <li><strong>ပစ္စုပ္ပန်:</strong> အတိတ်မှ အကျိုး (ဝိညာဉ်-ဝေဒနာ) နှင့် အနာဂတ်သို့ ဦးတည်မည့် အကြောင်း (တဏှာ-ဘဝ) နှစ်မျိုးစလုံး ပါဝင်၏</li>
+                        <li><strong>အနာဂတ်:</strong> ပစ္စုပ္ပန်၌ ပြုလုပ်သောကံ၏ အကျိုးဖြစ်သော ဇာတိနှင့် ဇရာမရဏ ဖြစ်ပေါ်မည်</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">သန္ဓိ ၃ ပါး — ချိတ်ဆက်မှုသုံးမျိုး</h2>
+
+                <div class="highlight">
+                    <h3 class="subsection-title">၁. အတိတ်-ပစ္စုပ္ပန်-သန္ဓိ</h3>
+                    <p><span class="pali">Saṅkhārapaccayā viññāṇaṁ</span></p>
+                    <p style="margin-top: 10px;">အတိတ်ဘဝ၌ ပြုလုပ်ခဲ့သော သင်ခါရ (ပြုပြင်ဖန်တီးမှု) သည် ဤဘဝ ဝိညာဉ် (သိမြင်ခြင်း) ကို ဖြစ်ပေါ်စေ၏။ ဆိုလိုသည်မှာ အတိတ်ဘဝ ပြုခဲ့သောကံသည် ဤဘဝ ပဋိသန္ဓိဖြစ်ရခြင်းကို ဖြစ်ပေါ်စေ၏။</p>
+                </div>
+
+                <div class="highlight">
+                    <h3 class="subsection-title">၂. ပစ္စုပ္ပန်-ပစ္စုပ္ပန်-သန္ဓိ</h3>
+                    <p><span class="pali">Vedanāpaccayā taṇhā</span></p>
+                    <p style="margin-top: 10px;">ဝေဒနာ (ခံစားမှု) သည် တဏှာ (တပ်မက်မှု) ကို ဖြစ်ပေါ်စေ၏။ ဒုက္ခမှ လွတ်မြောက်ရေးအတွက် <strong>အရေးအကြီးဆုံးသောနေရာ</strong> — ဝေဒနာနောက်မှ တဏှာ မဖြစ်ပေါ်ရအောင် ဖြတ်တောက်နိုင်သောနေရာ ဖြစ်သည်။</p>
+                </div>
+
+                <div class="highlight">
+                    <h3 class="subsection-title">၃. ပစ္စုပ္ပန်-အနာဂတ်-သန္ဓိ</h3>
+                    <p><span class="pali">Bhavapaccayā jāti</span></p>
+                    <p style="margin-top: 10px;">ပစ္စုပ္ပန်၌ ဘဝ (ကံ) သည် အနာဂတ် ဇာတိ (မွေးဖွားခြင်း) ကို ဖြစ်ပေါ်စေ၏။ ဆိုလိုသည်မှာ ဤဘဝ ပြုလုပ်သောကံသည် နောင်ဘဝ မွေးဖွားခြင်းကို ဖြစ်ပေါ်စေမည်ဖြစ်သည်။</p>
+                </div>
+
+                <div class="note" style="margin-top: 30px; background: linear-gradient(135deg, rgba(212, 114, 43, 0.15) 0%, rgba(196, 169, 98, 0.1) 100%);">
+                    <strong>⚠️ အရေးကြီးသောအချက်:</strong> ဒုတိယသန္ဓိ (ပစ္စုပ္ပန်-ပစ္စုပ္ပန်-သန္ဓိ) သည် တရားပွားများရာ၌ အရေးအကြီးဆုံးဖြစ်သည်။ ဤနေရာ၌ သတိသမ္ပဇဉ်ဖြင့် ဒုက္ခ၏ ဆက်နွယ်မှုကို ဖြတ်တောက်နိုင်သည် — ဝေဒနာနောက်မှ တဏှာ မဖြစ်ပေါ်ရအောင် ကာကွယ်ခြင်းဖြင့်။ ဤနေရာ၌ ဖြတ်တောက်နိုင်ပါက ကံသစ် (ဘဝ) မဆောင်ရွက်မိတော့ဘဲ အနာဂတ် ဇာတိ (မွေးဖွားခြင်း) မဖြစ်ပေါ်တော့မည် ဖြစ်သည်။
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">ဝဋ် ၃ ပါးနှင့် မူလ ၂ ပါး</h2>
+
+                <h3 class="subsection-title">ဝဋ် ၃ ပါး</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ဝဋ်</th>
+                            <th>အဓိပ္ပာယ်</th>
+                            <th>ပါဝင်သောချက်</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>ကိလေသဝဋ်</strong></td>
+                            <td>ကိလေသ၏ ဝဋ်</td>
+                            <td>အဝိဇ္ဇာ၊ တဏှာ၊ ဥပါဒါန်</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ကမ္မဝဋ်</strong></td>
+                            <td>ကံ၏ ဝဋ်</td>
+                            <td>သင်ခါရ၊ ဘဝ</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ဝိပါကဝဋ်</strong></td>
+                            <td>ဝိပါက (အကျိုး) ၏ ဝဋ်</td>
+                            <td>ဝိညာဉ်၊ နာမ်ရုပ်၊ သဠာယတန၊ ဖဿ၊ ဝေဒနာ၊ ဇာတိ၊ ဇရာမရဏ</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title" style="margin-top: 40px;">မူလ ၂ ပါး</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>မူလ</th>
+                            <th>အဓိပ္ပာယ်</th>
+                            <th>ပါဝင်သောချက်</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>ကိလေသမူလ</strong></td>
+                            <td>ကိလေသ၏ မြစ်ဖျားဦး<br>ဒုက္ခ၏ ရင်းမြစ်</td>
+                            <td>အဝိဇ္ဇာ၊ တဏှာ</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ကမ္မမူလ</strong></td>
+                            <td>ကံ၏ မြစ်ဖျားဦး<br>ဘဝသစ်ကို ဖြစ်ပေါ်စေသောကံ</td>
+                            <td>သင်ခါရ၊ ဘဝ</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note" style="margin-top: 25px;">
+                    <strong>ဆက်ဆံမှု:</strong> ကိလေသမူလ → ကမ္မမူလ → ဝိပါက (အကျိုး) → ကိလေသမူလ (ပြန်ဝိုင်းလာ)<br>
+                    ပညာဥာဏ်ဖြင့် ဖြတ်တောက်မချင်း ဒုက္ခ၏ ဝဋ်ကြီးသည် မဆုံးနိုင်ဘဲ ဝိုင်းပတ်နေမည်ဖြစ်သည်။
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">ပစ္စည်း ၂၄ ပါး (Paccaya 24)</h2>
+
+                <p>ပစ္စည်း ၂၄ ပါးဆိုသည်မှာ ဓမ္မများ၏ အပြန်အလှန်ဆက်ဆံမှုကို အနှစ်သာရပြသော ဆက်ဆံမှု ၂၄ မျိုးဖြစ်ပြီး၊ အဘိဓမ္မာ အပိုင်း ၈ ပစ္စယသင်္ဂဟ (ဆက်ဆံမှုပေါင်းစည်းချက်) ၌ ပါဝင်သည်။</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>အမှတ်</th>
+                            <th>မြန်မာ</th>
+                            <th>ပါဠိ</th>
+                            <th>အကျဉ်းချုပ် အဓိပ္ပာယ်</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>၁</td><td>ဟေတုပစ္စည်း</td><td><span class="pali">Hetupaccaya</span></td><td>မြစ်ဖျားကောင်းပြုနေသည် (လောဘ၊ ဒေါသ၊ မောဟ၊ အလောဘ၊ အဒေါသ၊ အမောဟ)</td></tr>
+                        <tr><td>၂</td><td>အာရမ္မဏပစ္စည်း</td><td><span class="pali">Ārammaṇapaccaya</span></td><td>အာရုံဖြစ်နေသည်</td></tr>
+                        <tr><td>၃</td><td>အဓိပတိပစ္စည်း</td><td><span class="pali">Adhipatipaccaya</span></td><td>အကြီးအမှူးဖြစ်နေသည် (ဆန္ဒ၊ ဝိရိယ၊ စိတ်၊ ဝိမင်္သာ)</td></tr>
+                        <tr><td>၄</td><td>အနန္တရပစ္စည်း</td><td><span class="pali">Anantarapaccaya</span></td><td>ဆက်ဆက်ဖြစ်နေသည်</td></tr>
+                        <tr><td>၅</td><td>သမနန္တရပစ္စည်း</td><td><span class="pali">Samanantarapaccaya</span></td><td>တသမတ်တည်း ဆက်ဆက်ဖြစ်နေသည်</td></tr>
+                        <tr><td>၆</td><td>သဟဇာတပစ္စည်း</td><td><span class="pali">Sahajātapaccaya</span></td><td>တပြိုင်နက်ဖြစ်ပေါ်နေသည်</td></tr>
+                        <tr><td>၇</td><td>အညမညပစ္စည်း</td><td><span class="pali">Aññamaññapaccaya</span></td><td>အပြန်အလှန်ပစ္စည်းဖြစ်နေသည်</td></tr>
+                        <tr><td>၈</td><td>နိဿယပစ္စည်း</td><td><span class="pali">Nissayapaccaya</span></td><td>မှီတင်းစရာဖြစ်နေသည်</td></tr>
+                        <tr><td>၉</td><td>ဥပနိဿယပစ္စည်း</td><td><span class="pali">Upanissayapaccaya</span></td><td>နီးစပ်သောအကြောင်းဖြစ်နေသည်</td></tr>
+                        <tr><td>၁၀</td><td>ပုရေဇာတပစ္စည်း</td><td><span class="pali">Purejātapaccaya</span></td><td>ဦးဆုံးဖြစ်ပေါ်သည်</td></tr>
+                        <tr><td>၁၁</td><td>ပစ္ဆာဇာတပစ္စည်း</td><td><span class="pali">Pacchājātapaccaya</span></td><td>နောက်မှဖြစ်ပေါ်သည်</td></tr>
+                        <tr><td>၁၂</td><td>အာသေဝနပစ္စည်း</td><td><span class="pali">Āsevanapaccaya</span></td><td>ဆက်ဆက်ဖြစ်ပေါ်နေသည်</td></tr>
+                        <tr><td>၁၃</td><td>ကမ္မပစ္စည်း</td><td><span class="pali">Kammapaccaya</span></td><td>ကံဖြစ်နေသည်</td></tr>
+                        <tr><td>၁၄</td><td>ဝိပါကပစ္စည်း</td><td><span class="pali">Vipākapaccaya</span></td><td>ဝိပါကဖြစ်နေသည် (ကံ၏အကျိုး)</td></tr>
+                        <tr><td>၁၅</td><td>အာဟာရပစ္စည်း</td><td><span class="pali">Āhārapaccaya</span></td><td>အာဟာရဖြစ်နေသည်</td></tr>
+                        <tr><td>၁၆</td><td>ဣန္ဒြိယပစ္စည်း</td><td><span class="pali">Indriyapaccaya</span></td><td>ဣန္ဒြိယဖြစ်နေသည်</td></tr>
+                        <tr><td>၁၇</td><td>ဈာနပစ္စည်း</td><td><span class="pali">Jhānapaccaya</span></td><td>ဈာနဖြစ်နေသည်</td></tr>
+                        <tr><td>၁၈</td><td>မဂ္ဂပစ္စည်း</td><td><span class="pali">Maggapaccaya</span></td><td>မဂ်ဖြစ်နေသည်</td></tr>
+                        <tr><td>၁၉</td><td>သမ္ပယုတ္တပစ္စည်း</td><td><span class="pali">Sampayuttapaccaya</span></td><td>ဆက်ဆံပေါင်းဖက်ဖြစ်နေသည်</td></tr>
+                        <tr><td>၂၀</td><td>ဝိပ္ပယုတ္တပစ္စည်း</td><td><span class="pali">Vippayuttapaccaya</span></td><td>မဆက်ဆံဘဲဖြစ်နေသည်</td></tr>
+                        <tr><td>၂၁</td><td>အတ္ထိပစ္စည်း</td><td><span class="pali">Atthipaccaya</span></td><td>ရှိနေသည်</td></tr>
+                        <tr><td>၂၂</td><td>နတ္ထိပစ္စည်း</td><td><span class="pali">Natthipaccaya</span></td><td>မရှိဘဲဖြစ်နေသည်</td></tr>
+                        <tr><td>၂၃</td><td>ဝိဂတပစ္စည်း</td><td><span class="pali">Vigatapaccaya</span></td><td>ကျော်လွန်သွားသည်</td></tr>
+                        <tr><td>၂၄</td><td>အဝိဂတပစ္စည်း</td><td><span class="pali">Avigatapaccaya</span></td><td>မကျော်လွန်သေးဘဲဖြစ်နေသည်</td></tr>
+                    </tbody>
+                </table>
+
+                <div class="note">
+                    ပစ္စည်း ၂၄ ပါးသည် ဓမ္မအားလုံး၏ အပြန်အလှန်ဆက်ဆံမှုကို နက်ရှိုင်းစွာ ဖော်ပြ၏။ အဘိဓမ္မာဒဿနပညာ၏ အနှစ်သာရဖြစ်ကာ တကယ်တမ်းတည်ရှိပုံကို နားလည်ရန် ကူညီ၏။
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">ပဋိစ္စသမုပ္ပာဒ် ဝဋ်ကြီးကို ဖြတ်တောက်ခြင်း</h2>
+
+                <div class="highlight">
+                    <p class="pali" style="text-align: center; margin-bottom: 20px;">
+                        Tassāyeva taṇhāya asesavirāganirodhā upādānanirodho<br>
+                        Upādānanirodhā bhavanirodho<br>
+                        Bhavanirodhā jātinirodho<br>
+                        Jātinirodhā jarāmaraṇaṁ sokaparidevadukkhadomanassupāyāsā nirujjhanti<br>
+                        Evametassa kevalassa dukkhakkhandhassa nirodho hoti
+                    </p>
+
+                    <p>ထိုတဏှာကိုပင် အကြွင်းမဲ့ ကင်းကွာလျှင် ဥပါဒါန် ချုပ်သည်<br>
+                    ဥပါဒါန် ချုပ်လျှင် ဘဝ ချုပ်သည်<br>
+                    ဘဝ ချုပ်လျှင် ဇာတိ ချုပ်သည်<br>
+                    ဇာတိ ချုပ်လျှင် ဇရာမရဏ၊ သောက၊ ပရိဒေဝ၊ ဒုက္ခ၊ ဒေါမနဿ၊ ဥပါယာသ — အားလုံး ချုပ်သည်<br>
+                    ဤသို့ဖြင့် ဒုက္ခကြီးတစ်ရပ်လုံး ချုပ်ငြိမ်း၏</p>
+                </div>
+
+                <div class="note" style="margin-top: 30px; background: linear-gradient(135deg, rgba(212, 114, 43, 0.15) 0%, rgba(196, 169, 98, 0.1) 100%);">
+                    <h3 class="subsection-title">အရေးကြီးသော တရားပွားများရမည့် နည်းလမ်းများ</h3>
+                    <ul>
+                        <li><strong>ဝေဒနာကို ဆင်ခြင်ရန်:</strong> သုခ၊ ဒုက္ခ၊ ဥပေကျ ဝေဒနာ ဖြစ်ပေါ်ပါက "ဝေဒနာ" ဟု သတိပြုမှတ်ရန်</li>
+                        <li><strong>တဏှာ မဖြစ်ပေါ်ရအောင်:</strong> သတိသမ္ပဇဉ်ဖြင့် ဝေဒနာကို ဂရုပြုကာ ကြိုက်ရှက်-မကြိုက်ရှက် မဖြစ်ရအောင် ကင်းကွာစေရန်</li>
+                        <li><strong>အနိစ္စကို မြင်ရန်:</strong> ဝေဒနာများသည် ဖြစ်ပေါ်၍ တည်ကာ ချုပ်ဆုံးသည်ဟု သိမြင်ရန်</li>
+                        <li><strong>ဥပေကျဆောင်ရွက်ရန်:</strong> ဖြစ်ပေါ်သောဝေဒနာ၌ ကြိုက်ဝမ်းမြောက်ခြင်းလည်း မဖြစ်၊ မကြိုက်ဝမ်းနည်းခြင်းလည်း မဖြစ်ဘဲနေနိုင်ရန်</li>
+                    </ul>
+
+                    <p style="margin-top: 20px; font-weight: 600; color: var(--burgundy);">
+                        ဤသို့ ပြုနိုင်ပါက တဏှာ မဖြစ်ပေါ်တော့ပေ။ တဏှာ မဖြစ်ပါက ဥပါဒါန် မဖြစ်ပေ။ ဥပါဒါန် မဖြစ်ပါက ဘဝ မဖြစ်ပေ။ ဘဝ မဖြစ်ပါက ဘဝသစ် ဇာတိ မဖြစ်ပေ။ ဇာတိ မဖြစ်ပါက ဇရာမရဏ နှင့် ဒုက္ခများ မဖြစ်တော့ပေ။ ဤသည်ပင် ပဋိစ္စသမုပ္ပာဒ် ဝဋ်ကြီးကို အောင်မြင်စွာ ဖြတ်တောက်ခြင်း ဖြစ်သည်။
+                    </p>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">နိဂုံး</h2>
+
+                <div class="highlight">
+                    <p><strong>ပဋိစ္စသမုပ္ပာဒ် (သဘောတရားမှီ ဖြစ်ပေါ်ခြင်း)</strong> ဆိုသည်မှာ ဆက်နွယ်မှုဆိုင်ရာ စကြဝဠာ ဥပဒေ ဖြစ်ပြီး ဤလောက၌ ရှိသမျှ ဖြစ်ရပ်မျှသည် အကြောင်းပြုပြောင်း ဖြစ်ပေါ်ကြသည်ဟု ဖော်ပြ၏။ အကြောင်းမဲ့ ဖြစ်ပေါ်သောဖြစ်ရပ်မရှိ။</p>
+
+                    <p style="margin-top: 15px;"><strong>ပဋိစ္စသမုပ္ပာဒ် လေ့လာခြင်းသည်</strong> ကျွန်ုပ်တို့အား:</p>
+                    <ul style="margin-top: 10px;">
+                        <li>ဒုက္ခ၏ ရင်းမြစ်ကို နားလည်ရ၏</li>
+                        <li>ဒုက္ခကို မှန်ကန်စွာ ချုပ်ငြိမ်းနိုင်သောနည်းကို မြင်ရ၏</li>
+                        <li>တရားပွားများနိုင်ရ၏</li>
+                        <li>သံသရာ ဝဋ်ကြီးကို ဖြတ်တောက်နိုင်ရ၏</li>
+                        <li>နိဗ္ဗာန်ကို ရောက်ရှိနိုင်ရ၏</li>
+                    </ul>
+
+                    <p style="margin-top: 20px; font-style: italic; color: var(--burgundy);">
+                        "မည်သူမဆို ပဋိစ္စသမုပ္ပာဒ်ကို မြင်ပါက ထိုသူသည် ဓမ္မကို မြင်သည်<br>
+                        မည်သူမဆို ဓမ္မကို မြင်ပါက ထိုသူသည် ဘုရားရှင်ကို မြင်သည်"
+                    </p>
+                </div>
+
+                <p class="pali" style="text-align: center; margin-top: 40px; font-size: 1.2rem; color: var(--orange);">
+                    Sabbadānaṁ dhammadānaṁ jināti<br>
+                    <span style="font-size: 0.9rem; font-style: normal; display: block; margin-top: 10px;">
+                    ဓမ္မ ပေးလှူခြင်းသည် အလှူများအားလုံးကို နိုင်သည်
+                    </span>
+                </p>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang, btn) {
+            ['thai', 'english', 'myanmar'].forEach(function(l) {
+                document.getElementById(l).classList.remove('active');
+            });
+            document.getElementById(lang).classList.add('active');
+            document.querySelectorAll('.lang-btn').forEach(function(b) {
+                b.classList.remove('active');
+            });
+            btn.classList.add('active');
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>
