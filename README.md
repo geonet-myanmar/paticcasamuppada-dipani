@@ -250,7 +250,6 @@ If you find this resource helpful, please consider giving it a star ⭐ on GitHu
 
 ### Planned Features
 - [x] ~~Additional language translations (Burmese)~~ ✅ Done in v2.0.0
-- [ ] Additional language translations (Sinhala, Chinese)
 - [ ] Audio pronunciation guide for Pāli terms
 - [ ] Interactive diagrams for the Wheel of Becoming
 - [ ] Quiz feature for self-study
@@ -293,3 +292,4 @@ May this resource help all beings understand the path to the cessation of suffer
 For the welfare of many, for the happiness of many, out of compassion for the world.
 
 *Last updated: March 2026 — v2.0.0 trilingual edition*
+
